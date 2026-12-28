@@ -12,7 +12,7 @@
     "check": "pnpm typecheck && pnpm lint"
   },
   "devDependencies": {
-    "@babel/core": "7.29.21",
+    "@babel/core": "8.1.9",
     "@emotion/react": "11.14.0",
     "@eslint/js": "10.0.1",
     "@types/react": "19.3.4",
